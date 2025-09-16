@@ -16,10 +16,10 @@ Admin có thể quản lý sản phẩm, đơn hàng và khách hàng.
 - Triển khai: XAMPP / Localhost
 
 ## 📸 Giao diện
-(<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/688fd36b-2998-42ad-af43-47074b19d03a" />
+- Home.page:(<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/688fd36b-2998-42ad-af43-47074b19d03a" />
 )
 
-(<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4936bead-2345-447d-b22c-14b2b4f06493" />
+- Cart-page:(<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4936bead-2345-447d-b22c-14b2b4f06493" />
 )
 # Biểu Đồ Lớp(Class-Diagram)!
 <img width="300" height="300" alt="classdiagram_restaurant" src="https://github.com/user-attachments/assets/a7ecb3ba-4fef-4dad-aa0b-7df5f2835acb" />
