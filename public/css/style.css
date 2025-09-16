@@ -1,0 +1,303 @@
+body{
+    display: block;
+    margin: 0;
+    padding: 0;
+
+}
+/* Định dạng layout header và menu */
+header {
+    color: rgb(31, 209, 34);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    max-width: 2000px;
+    margin: 0 auto;
+    background-color: rgb(147, 144, 51);
+    border-bottom: 2px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.form p{
+  font-size: 20px;
+  color: rgb(68, 45, 167);
+  font-weight: bold;
+}
+.logo.h1{
+    font-size: 10px;
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    color: red;
+    font-weight: bold;
+}
+/* Menu ngang */
+.menu {
+    display: flex;
+    gap: 30px;
+    justify-content: space-evenly;
+    background-color: #f8f8f8;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+.menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 8px 12px;
+    display: inline-block;
+    cursor: pointer;
+    transition: transform 0.3s cubic-bezier( 0.25,0.8,0.25,1),
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.menu a:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-6px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+.main-content {
+    padding-left: 123px;  /* Dịch sang phải */
+}
+
+.product-wrapper {
+    margin-bottom: 50px; /* Tạo khoảng cách phía dưới */
+}
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.product {
+  width: 250px;
+  background-color: #843537;
+  padding: 10px;
+  border-radius: 10px;
+  color: rgb(212, 219, 34);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 350px;
+}
+
+.product img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.product h3 {
+  margin: 10px 0;
+  font-weight: bold;
+  color: #c2d518;
+}
+
+.add-to-cart {
+  background-color: rgb(53, 161, 71);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 10px 0;
+  text-align: center;
+  font-weight: bold;
+   transition: transform 0.3s cubic-bezier( 0.25,0.8,0.25,1),
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.add-to-cart:hover {
+  background-color: #cbdf17;
+  color: #fff;
+  transform: translateY(-6px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.product p {
+  margin-top: auto;
+  font-weight: normal;
+  font-size: 16px;
+  color: rgb(181, 212, 26);
+}
+
+
+
+/*-------------footer-------*/
+
+.footer {
+  background-color:#796e6e; 
+  color: white;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 250px;
+  margin: 10px;
+}
+
+.footer-logo {
+  width: 60px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.footer-column h4,
+.footer-column h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+  text-decoration: underline;
+}
+
+.fb-img {
+  width: 100%;
+  border-radius: 5px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255,255,255,0.3);
+  font-size: 14px;
+  color: #eee;
+}
+/*------nút tròn nối-------*/
+
+.contact-button {
+  position: fixed;
+  right: 20px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  cursor: pointer;
+  z-index: 1500;
+  transition: background-color 0.3s ease;
+}
+
+.contact-button i {
+  font-size: 24px;
+}
+
+/* Nút gọi điện: màu xanh lá */
+.contact-button.phone {
+  background-color: #7bb442;
+  bottom: 120px;  /* cách đáy màn hình */
+}
+
+/* Nút messenger: gradient */
+.contact-button.messenger {
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  bottom: 50px; /* thấp hơn nút gọi điện */
+}
+
+/* Hiệu ứng hover */
+.contact-button.phone:hover {
+  background-color: #5a8a31;
+}
+
+.contact-button.messenger:hover {
+  background: linear-gradient(45deg, #0072ff, #00c6ff);
+}
+/* Container chung cho sidebar + sản phẩm */
+.product-section {
+  display: flex;
+  gap: 20px; /* khoảng cách giữa sidebar và phần sản phẩm */
+  padding: 20px;
+  background-color: #f5f5f5; /* màu nền nhẹ cho vùng này nếu muốn */
+}
+
+/* Sidebar bên trái */
+.sidebar {
+  width: 220px; /* điều chỉnh theo độ rộng bạn muốn */
+  background-color:wheat;
+  padding: 15px;
+  border-radius: 8px;
+  flex-shrink: 0;
+  box-sizing: border-box;
+}
+
+.sidebar-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.sidebar-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-list li {
+  margin-bottom: 10px;
+}
+
+.sidebar-list li a {
+  text-decoration: none;
+  color: #555;
+  transition: color 0.2s;
+}
+
+.sidebar-list li a:hover {
+  color: #7da442; /* màu khi hover */
+}
+
+/* Phần sản phẩm chính */
+.main-products {
+  flex: 1; /* vùng sản phẩm chiếm phần còn lại */
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* đảm bảo responsive */
+@media (max-width: 768px) {
+  .product-section {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+  }
+}
+
+

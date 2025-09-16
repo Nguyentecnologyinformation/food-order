@@ -1,0 +1,89 @@
+/* Container nhóm search + cart */
+.search-cart-group {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* khoảng cách giữa ô tìm kiếm và icon giỏ hàng */
+}
+
+/* Search container */
+.search-container {
+  position: relative;
+}
+
+.search-input {
+  padding: 10px 40px 10px 15px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  width: 250px; /* hoặc phù hợp với layout */
+}
+
+/* nút tìm kiếm (icon kính lúp) */
+.search-button {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.search-button i {
+  font-size: 18px;
+  color: #666;
+}
+/*-------------chat--------*/
+.chat-container {
+  position: fixed;
+  left: 20px; /* Khoảng cách từ lề trái */
+  bottom: 80px; /* Khoảng cách từ đáy trang, điều chỉnh sao cho không che footer */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 9999;
+}
+
+.chat-button {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: 600;
+  color: white;
+  text-decoration: none;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.3s ease;
+}
+
+.chat-zalo {
+  background-color: #8cbf2a;
+}
+
+.chat-zalo:hover {
+  background-color: #7aaa26;
+}
+
+.chat-facebook {
+  background-color: #1256a0;
+}
+
+.chat-facebook:hover {
+  background-color: #0e4580;
+}
+
+.chat-hotline {
+  background-color: #d70f4a;
+}
+
+.chat-hotline:hover {
+  background-color: #b90c3c;
+}
+
+.chat-icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
